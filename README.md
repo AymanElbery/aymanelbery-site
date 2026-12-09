@@ -1,6 +1,6 @@
 # aymanelbery.pages.dev
 
-Personal career site of Ayman Elbery (bilingual Arabic/English, light/dark theme) with a recruiter chat widget. Live: https://aymanelbery.pages.dev
+Personal career site of Ayman Elbery (bilingual Arabic/English, light/dark theme) with a recruiter chat widget and an optional interactive terminal. Live: https://aymanelbery.pages.dev
 
 ## Structure
 
@@ -12,6 +12,7 @@ Personal career site of Ayman Elbery (bilingual Arabic/English, light/dark theme
 | `css/fonts/` | `jfflat.woff`, `sanslat.woff` (extracted from what used to be inline base64). |
 | `js/main.js` | Language toggle (Arabic/English) and the achievements before/after animation. |
 | `js/widget.js` | Chat widget logic. |
+| `js/terminal.js`, `css/terminal.css` | Optional interactive terminal (see below). |
 | `assets/` | `favicon.png`, `logo.png` (extracted from what used to be inline base64). |
 | `Ayman_Elbery_CV.pdf`, `Ayman_Elbery_CV.docx` | CV downloads linked from the site. |
 | `og-image-v2.jpg` | Social preview image. |
@@ -29,6 +30,15 @@ Personal career site of Ayman Elbery (bilingual Arabic/English, light/dark theme
 - Same-origin check, 300 character cap, 10 requests per minute per IP (best effort, in memory), plain-text output.
 - If Workers AI fails or the free daily allowance runs out, the chat shows an "unavailable, see the CV" message.
 - No secrets in this repo. The worker has no keys; it only uses the `AI` binding.
+
+## Interactive terminal
+
+A small `>_` button in the bottom corner (or the `` ` `` key) opens a shell-style panel. Commands: `help`, `whoami`, `projects [--filter <tag>]`, `experience`, `skills`, `education`, `contact`, `clear`, `exit`. Up/Down browse history, Tab completes, Esc or the red dot closes it.
+
+- Answers are read from the page itself (the `data-ar` / `data-en` text of the hero, achievements, experience, skills, education and contact sections), so there is no second copy of the content to keep in sync. Output follows the page language.
+- `projects --filter` accepts a skills category (`backend`, `frontend`, ...), which expands to that category's tags, or any keyword; it matches the achievement text.
+- It is always black, like the macOS Terminal, and deliberately ignores the light/dark theme. No animations.
+- It is built entirely in `js/terminal.js`; `index.html` only links `css/terminal.css` and `js/terminal.js`, so the chatbot knowledge base extraction is unaffected.
 
 ## Deploy (Cloudflare Pages, dashboard upload)
 
