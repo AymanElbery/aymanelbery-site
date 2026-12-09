@@ -1,0 +1,21 @@
+#rc-btn{position:fixed;bottom:16px;inset-inline-end:16px;z-index:20;display:flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;border:0;background:var(--acc);color:var(--bg);font:inherit;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.28)}
+#rc-btn svg{width:18px;height:18px}
+#rc-panel{position:fixed;bottom:16px;inset-inline-end:16px;z-index:21;width:min(380px,calc(100% - 32px));height:min(540px,calc(100vh - 32px));display:none;flex-direction:column;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.35);overflow:hidden}
+#rc-panel.open{display:flex}
+#rc-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);font-weight:700;font-size:14px}
+#rc-head small{display:block;font-weight:400;color:var(--mute);font-size:12px;line-height:1.4}
+#rc-x{background:none;border:0;color:var(--mute);cursor:pointer;font-size:22px;line-height:1;padding:4px 8px}
+#rc-log{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.6}
+.rc-m{max-width:92%;padding:9px 12px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.rc-u{align-self:flex-end;background:var(--acc);color:var(--bg)}
+.rc-b{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
+.rc-src{margin-top:8px;padding-top:6px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute);white-space:normal}
+.rc-src a{display:block;text-decoration:underline}
+.rc-chips{display:flex;flex-wrap:wrap;gap:6px}
+.rc-chips button{background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:5px 11px;font:inherit;font-size:12.5px;cursor:pointer}
+#rc-form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+#rc-in{flex:1;min-width:0;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit;font-size:14px}
+#rc-send{background:var(--acc);color:var(--bg);border:0;border-radius:10px;padding:0 14px;font:inherit;font-weight:700;cursor:pointer}
+#rc-send:disabled{opacity:.5;cursor:default}
+#rc-note{padding:0 12px 8px;font-size:11px;color:var(--mute)}
+@media(max-width:700px){#rc-panel{bottom:8px;inset-inline-end:8px;width:calc(100% - 16px);height:min(75vh,560px)}}

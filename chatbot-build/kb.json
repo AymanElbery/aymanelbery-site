@@ -1,0 +1,138 @@
+[
+ {
+  "id": "overview",
+  "href": "#top",
+  "le": "Overview",
+  "la": "نظرة عامة",
+  "en": "Riyadh . Saudi Arabia\nCairo . Egypt\nI build scalable enterprise platforms using AI tools\n10+ years designing and delivering scalable web platforms. Angular, NestJS, Node.js and Laravel, with deep experience in enterprise SSO, microservices, government integrations and AI-powered systems (LLMs and RAG).\nGet in touch See experience Download CV (PDF) Download CV (Word)\n10+ years of experience\n70,000+ users on platforms I built\n5 engineering roles\nRAG / LLM production AI work\nAyman Elbery. Senior Full-Stack Engineer / Technical Team Leader / Software Engineer. Nationality: Egyptian. Work status: transferable Iqama (Saudi Arabia). Based in Riyadh, Saudi Arabia.\nSenior Full-Stack Software Engineer with 10+ years of experience designing and delivering scalable, enterprise-grade applications and digital platforms. Expert in Angular, NestJS, Node.js, Laravel, TypeScript, and microservices. Strong experience in enterprise authentication and SSO using Keycloak, including secure BFF and OAuth/OIDC architectures. Skilled in RESTful APIs, event-driven systems, RabbitMQ, Redis, Docker, Linux, and SQL/NoSQL databases. Experienced in complex enterprise and government integrations, high-availability deployments, and restricted/offline environments. Hands-on experience building AI-powered platforms using LLMs and RAG architectures. Proven ability to modernize legacy systems, establish engineering standards, and solve complex production challenges. Combines hands-on development with software architecture, technical leadership, mentoring, and focus on security, scalability, performance and maintainability.",
+  "ar": "الرياض . السعودية\nالقاهرة . مصر\nأبني منصات مؤسسية قابلة للتوسع باستخدام أدوات الذكاء الاصطناعي\nخبرة أكثر من 10 سنوات في تصميم وتسليم منصات ويب قابلة للتوسع. أعمل بـ Angular وNestJS وNode.js وLaravel، مع خبرة عميقة في الدخول الموحد المؤسسي والخدمات المصغرة والتكامل مع الجهات الحكومية وأنظمة الذكاء الاصطناعي (LLMs وRAG).\nتواصل معي الخبرة تحميل السيرة PDF تحميل السيرة Word\n10+ سنوات خبرة\n70,000+ مستخدم على منصات بنيتها\n5 وظائف هندسية\nRAG / LLM ذكاء اصطناعي في الإنتاج\nAyman Elbery. Senior Full-Stack Engineer / Technical Team Leader / Software Engineer. Nationality: Egyptian. Work status: transferable Iqama (Saudi Arabia). Based in Riyadh, Saudi Arabia.\nSenior Full-Stack Software Engineer with 10+ years of experience designing and delivering scalable, enterprise-grade applications and digital platforms. Expert in Angular, NestJS, Node.js, Laravel, TypeScript, and microservices. Strong experience in enterprise authentication and SSO using Keycloak, including secure BFF and OAuth/OIDC architectures. Skilled in RESTful APIs, event-driven systems, RabbitMQ, Redis, Docker, Linux, and SQL/NoSQL databases. Experienced in complex enterprise and government integrations, high-availability deployments, and restricted/offline environments. Hands-on experience building AI-powered platforms using LLMs and RAG architectures. Proven ability to modernize legacy systems, establish engineering standards, and solve complex production challenges. Combines hands-on development with software architecture, technical leadership, mentoring, and focus on security, scalability, performance and maintainability."
+ },
+ {
+  "id": "ach-1",
+  "href": "#ach-1",
+  "le": "Achievement: 01, One identity across every system",
+  "la": "إنجاز: 01, هوية موحدة لكل الأنظمة",
+  "en": "Achievement. 01, One identity across every system\nEach system has its own separate login and access management.\nCentralized authentication and SSO with Keycloak, serving multiple enterprise systems.",
+  "ar": "إنجاز. 01, هوية موحدة لكل الأنظمة\nكل نظام له تسجيل دخول وإدارة صلاحيات منفصلة.\nKeycloak كمصدر مركزي للمصادقة والدخول الموحد (SSO) لعدة أنظمة مؤسسية."
+ },
+ {
+  "id": "ach-2",
+  "href": "#ach-2",
+  "le": "Achievement: 02, Digital identity verification through national services",
+  "la": "إنجاز: 02, تحقق رقمي من الهوية عبر الخدمات الوطنية",
+  "en": "Achievement. 02, Digital identity verification through national services\nAn enterprise app cut off from national identity services.\nSecure integration with Nafath and Yakeen for digital identity verification.",
+  "ar": "إنجاز. 02, تحقق رقمي من الهوية عبر الخدمات الوطنية\nتطبيق مؤسسي معزول عن خدمات الهوية الوطنية.\nتكامل آمن مع نفاذ ويقين للتحقق الرقمي من الهوية."
+ },
+ {
+  "id": "ach-3",
+  "href": "#ach-3",
+  "le": "Achievement: 03, Microservices and event-driven architecture",
+  "la": "إنجاز: 03, خدمات مصغرة وبنية قائمة على الأحداث",
+  "en": "Achievement. 03, Microservices and event-driven architecture\nTightly coupled components calling each other directly.\nIndependent services communicating through events (NestJS, RabbitMQ, Redis).",
+  "ar": "إنجاز. 03, خدمات مصغرة وبنية قائمة على الأحداث\nمكونات متشابكة تعتمد على بعضها مباشرة.\nخدمات مستقلة تتواصل عبر الأحداث (NestJS وRabbitMQ وRedis)."
+ },
+ {
+  "id": "ach-4",
+  "href": "#ach-4",
+  "le": "Achievement: 04, RAG document intelligence",
+  "la": "إنجاز: 04, ذكاء المستندات بتقنية RAG",
+  "en": "Achievement. 04, RAG document intelligence\nOrganizational knowledge scattered across documents.\nUsers ask questions and get answers from their organization's documents using LLMs.",
+  "ar": "إنجاز. 04, ذكاء المستندات بتقنية RAG\nمعرفة المؤسسة مبعثرة في مستندات يصعب البحث فيها.\nالمستخدم يسأل ويحصل على إجابات من مستنداته باستخدام LLMs."
+ },
+ {
+  "id": "ach-5",
+  "href": "#ach-5",
+  "le": "Achievement: 05, Modernizing legacy applications",
+  "la": "إنجاز: 05, تحديث الأنظمة القديمة",
+  "en": "Achievement. 05, Modernizing legacy applications\nA legacy monolith, hard to maintain and extend.\nScalable, maintainable architecture with better reliability and development efficiency.",
+  "ar": "إنجاز. 05, تحديث الأنظمة القديمة\nتطبيق قديم متراص (Monolith) صعب الصيانة والتطوير.\nمعمارية قابلة للتوسع وسهلة الصيانة، بموثوقية وكفاءة تطوير أعلى."
+ },
+ {
+  "id": "ach-6",
+  "href": "#ach-6",
+  "le": "Achievement: 06, A simpler front-end over Azure DevOps",
+  "la": "إنجاز: 06, منصة مبسّطة فوق Azure DevOps",
+  "en": "Achievement. 06, A simpler front-end over Azure DevOps\nAzure DevOps can feel complex to users who are not familiar with it.\nAn Angular platform over Azure APIs for tasks, boards and sprints, with an attendance module plus reports, statistics and KPIs for managers.",
+  "ar": "إنجاز. 06, منصة مبسّطة فوق Azure DevOps\nAzure DevOps معقّد على المستخدمين غير المعتادين عليه.\nمنصة Angular فوق واجهات Azure البرمجية للمهام واللوحات والسبرنتات، مع وحدة للحضور والانصراف وتقارير وإحصائيات وKPIs للمديرين."
+ },
+ {
+  "id": "exp-1",
+  "href": "#exp-1",
+  "le": "Experience: SAMI (Saudi Arabian Military Industries)",
+  "la": "الخبرة: الشركة السعودية للصناعات العسكرية (سامي)",
+  "en": "Work experience. May 2023 - Present Riyadh, 3+ yrs, Now\nSenior Full-Stack Engineer\nSAMI (Saudi Arabian Military Industries)\nLead frontend architecture (Angular) with reusable components, shared libraries and coding standards in an offline environment\nDesign RESTful APIs, microservices, BFF and event-driven solutions\nArchitect centralized IAM and SSO with Keycloak and Oracle IDM (OAuth 2.0/OIDC, RBAC, MFA/OTP)\nBuild AI solutions including RAG-based document intelligence\nDeploy on Linux, Docker and high-availability setups, and mentor engineers\nBuilt an Angular platform as a simpler front-end to Azure DevOps (tasks, boards, sprints) via Azure APIs, with an attendance module plus reports, statistics and KPIs for managers",
+  "ar": "خبرة عملية. مايو 2023 - الآن الرياض, أكثر من 3 سنوات, الآن\nمهندس Full-Stack أول\nالشركة السعودية للصناعات العسكرية (سامي)\nقيادة معمارية الواجهات (Angular) بمكونات قابلة لإعادة الاستخدام ومعايير برمجة موحدة في بيئة معزولة\nتصميم واجهات REST وخدمات مصغرة (Microservices) وحلول قائمة على الأحداث\nبناء نظام مركزي للهوية والدخول الموحد باستخدام Keycloak وOracle IDM (OAuth 2.0/OIDC وRBAC وMFA)\nتطوير حلول ذكاء اصطناعي منها استخراج المعرفة من المستندات بتقنية RAG\nالنشر على Linux وDocker في بيئات عالية التوفر، وتوجيه المهندسين\nبناء منصة Angular مبسّطة كواجهة لـ Azure DevOps (المهام واللوحات والسبرنتات) عبر واجهات Azure البرمجية، مع وحدة للحضور والانصراف وتقارير وإحصائيات ومؤشرات أداء (KPIs) للمديرين"
+ },
+ {
+  "id": "exp-2",
+  "href": "#exp-2",
+  "le": "Experience: Saudi Electronic University (SEU)",
+  "la": "الخبرة: الجامعة السعودية الإلكترونية (SEU)",
+  "en": "Work experience. Nov 2019 - May 2023 Riyadh, 3 yrs 6 mo\nSenior Full-Stack Software Engineer\nSaudi Electronic University (SEU)\nBuilt and maintained large university platforms serving 70,000+ users with high availability, using Angular, Laravel, PHP, Node.js and TypeScript\nImplemented SSO with Oracle IDM and role-based access\nIntegrated Oracle, SQL Server, MySQL and national services such as Nafath and Yakeen",
+  "ar": "خبرة عملية. نوفمبر 2019 - مايو 2023 الرياض, 3 سنوات و6 أشهر\nمهندس Full-Stack أول\nالجامعة السعودية الإلكترونية (SEU)\nبناء وصيانة منصات جامعية كبيرة يستخدمها أكثر من 70,000 مستخدم بتوفر عالٍ، بـ Angular وLaravel وNode.js وTypeScript\nتنفيذ الدخول الموحد مع Oracle IDM وصلاحيات الأدوار\nالربط مع Oracle وSQL Server وMySQL ومع الخدمات الوطنية مثل نفاذ ويقين"
+ },
+ {
+  "id": "exp-3",
+  "href": "#exp-3",
+  "le": "Experience: Buseet",
+  "la": "الخبرة: Buseet",
+  "en": "Work experience. Jan 2019 - Nov 2019 Cairo, 10 mo\nSenior Software Engineer\nBuseet\nBuilt backend services and APIs for trips, bookings, routes and vehicles, plus operations dashboards\nImplemented real-time geospatial tracking and geofencing with Tile38",
+  "ar": "خبرة عملية. يناير 2019 - نوفمبر 2019 القاهرة, 10 أشهر\nمهندس برمجيات أول\nBuseet\nبناء خدمات خلفية وواجهات برمجية للرحلات والحجوزات والمسارات والمركبات، ولوحات تحكم للعمليات\nتنفيذ التتبع الجغرافي اللحظي والأسوار الجغرافية بـ Tile38"
+ },
+ {
+  "id": "exp-4",
+  "href": "#exp-4",
+  "le": "Experience: Afaqy",
+  "la": "الخبرة: Afaqy",
+  "en": "Work experience. Dec 2017 - Jan 2019 Cairo, 1 yr 1 mo\nFull-Stack Engineer\nAfaqy\nBuilt real-time vehicle tracking and map-based dashboards processing GPS and telemetry data with Angular, Laravel and TypeScript",
+  "ar": "خبرة عملية. ديسمبر 2017 - يناير 2019 القاهرة, سنة وشهر\nمهندس Full-Stack\nAfaqy\nبناء منصات تتبع المركبات اللحظي ولوحات خرائط تفاعلية تعالج بيانات GPS والقياس عن بعد، بـ Angular وLaravel وTypeScript"
+ },
+ {
+  "id": "exp-5",
+  "href": "#exp-5",
+  "le": "Experience: Ad-tech and publishing platform",
+  "la": "الخبرة: منصة إعلانات ونشر",
+  "en": "Work experience. Jan 2016 - Aug 2016 Cairo, 7 mo\nBackend Engineer\nAd-tech and publishing platform\nBuilt PHP/Laravel services for content recommendation, publisher management and ad campaigns\nOptimized queries and modernized legacy Phalcon apps",
+  "ar": "خبرة عملية. يناير 2016 - أغسطس 2016 القاهرة, 7 أشهر\nمهندس Backend\nمنصة إعلانات ونشر\nبناء خدمات PHP/Laravel لتوصية المحتوى وإدارة الناشرين والحملات الإعلانية\nتحسين الاستعلامات وتحديث تطبيقات Phalcon القديمة"
+ },
+ {
+  "id": "skills",
+  "href": "#skills",
+  "le": "Skills",
+  "la": "المهارات",
+  "en": "Skills\nFrontend\nAngular, TypeScript, JavaScript\nBackend\nNestJS, Node.js, Laravel, PHP, REST APIs\nArchitecture\nMicroservices, Event-driven, BFF, RabbitMQ, Redis\nIdentity and integrations\nKeycloak, OAuth / OIDC, Oracle IDM, Nafath, Yakeen\nInfrastructure\nDocker, Kubernetes, Linux, Apache, High availability\nData and AI\nSQL / NoSQL, Oracle, MySQL, LLMs, RAG",
+  "ar": "المهارات\nالواجهات الأمامية\nAngular, TypeScript, JavaScript\nالخلفية\nNestJS, Node.js, Laravel, PHP, REST APIs\nالمعمارية\nMicroservices, Event-driven, BFF, RabbitMQ, Redis\nالهوية والتكامل\nKeycloak, OAuth / OIDC, Oracle IDM, Nafath, Yakeen\nالبنية التحتية\nDocker, Kubernetes, Linux, Apache, High availability\nالبيانات والذكاء الاصطناعي\nSQL / NoSQL, Oracle, MySQL, LLMs, RAG"
+ },
+ {
+  "id": "cv-skills",
+  "href": "Ayman_Elbery_CV.pdf",
+  "le": "CV (PDF): full skills list",
+  "la": "السيرة الذاتية PDF: المهارات",
+  "en": "Skills (from CV). Frontend: Angular (v9-v20), TypeScript, JavaScript, RxJS, NgRx, Angular Material, Tailwind CSS, HTML5, CSS3, Responsive Design, Bootstrap. Backend & APIs: NestJS, Node.js, Laravel, PHP, Express.js, Phalcon, RESTful APIs, SOAP, Microservices, BFF Architecture. Identity & Security: Keycloak, SSO, OAuth 2.0, OpenID Connect (OIDC), PKCE, JWT, Oracle IDM. Databases & Caching: Oracle, SQL Server, PostgreSQL, MySQL, MongoDB, Redis, TypeORM. Messaging & Real-Time: RabbitMQ, WebSockets, Event-Driven Architecture, Asynchronous Processing. Maps & Geospatial: Tile38, Leaflet, Geofencing, GPS Tracking, Location-Based Services, Geospatial Queries. AI & LLM: RAG Architecture, LLM Integration, Vector Databases, Qdrant, AI-Powered Document Search, Prompt Engineering. DevOps & Infrastructure: Docker, Docker Compose, Linux, Red Hat Enterprise Linux, Apache HTTPD, Nginx, Load Balancing, Systemd, Offline/Air-Gapped Deployments. Enterprise Integration: Software AG webMethods, REST/SOAP Integrations, Nafath, Yakeen, NIC Government & Third-Party APIs, SMS and payment gateways. Architecture & Engineering: Clean Architecture, SOLID Principles, Design Patterns, System Design, API Design, High Availability, Scalability, Performance Optimization. Tools: Git, GitHub, GitLab, VS Code, Postman, Swagger/OpenAPI, Jira, npm, Composer, Azure.",
+  "ar": "Skills (from CV). Frontend: Angular (v9-v20), TypeScript, JavaScript, RxJS, NgRx, Angular Material, Tailwind CSS, HTML5, CSS3, Responsive Design, Bootstrap. Backend & APIs: NestJS, Node.js, Laravel, PHP, Express.js, Phalcon, RESTful APIs, SOAP, Microservices, BFF Architecture. Identity & Security: Keycloak, SSO, OAuth 2.0, OpenID Connect (OIDC), PKCE, JWT, Oracle IDM. Databases & Caching: Oracle, SQL Server, PostgreSQL, MySQL, MongoDB, Redis, TypeORM. Messaging & Real-Time: RabbitMQ, WebSockets, Event-Driven Architecture, Asynchronous Processing. Maps & Geospatial: Tile38, Leaflet, Geofencing, GPS Tracking, Location-Based Services, Geospatial Queries. AI & LLM: RAG Architecture, LLM Integration, Vector Databases, Qdrant, AI-Powered Document Search, Prompt Engineering. DevOps & Infrastructure: Docker, Docker Compose, Linux, Red Hat Enterprise Linux, Apache HTTPD, Nginx, Load Balancing, Systemd, Offline/Air-Gapped Deployments. Enterprise Integration: Software AG webMethods, REST/SOAP Integrations, Nafath, Yakeen, NIC Government & Third-Party APIs, SMS and payment gateways. Architecture & Engineering: Clean Architecture, SOLID Principles, Design Patterns, System Design, API Design, High Availability, Scalability, Performance Optimization. Tools: Git, GitHub, GitLab, VS Code, Postman, Swagger/OpenAPI, Jira, npm, Composer, Azure."
+ },
+ {
+  "id": "education",
+  "href": "#education",
+  "le": "Education and certificates",
+  "la": "التعليم والشهادات",
+  "en": "Education and certificates\nB.Sc. Computer Science\nFaculty of Computers and Information, Benha University. Graduated 2016.\nDocker & Kubernetes: The Practical Guide\nCertificate of completion, 23.5 hours. July 2021.\nLanguages\nArabic (native). English (professional).\nCV: Bachelor's Degree in Computer Science, Faculty of Computers & Information, Benha University, Egypt. Graduation year 2016, overall grade Good. Certifications: AWS Technical Essentials (AWS); Docker & Kubernetes: The Practical Guide (Udemy). Languages: Arabic (native), English (professional working proficiency).",
+  "ar": "التعليم والشهادات\nبكالوريوس علوم الحاسب\nكلية الحاسبات والمعلومات، جامعة بنها. تخرج 2016.\nDocker & Kubernetes: The Practical Guide\nشهادة إتمام، 23.5 ساعة. يوليو 2021.\nاللغات\nالعربية (اللغة الأم). الإنجليزية (احترافي).\nCV: Bachelor's Degree in Computer Science, Faculty of Computers & Information, Benha University, Egypt. Graduation 2016, grade Good. Certifications: AWS Technical Essentials; Docker & Kubernetes: The Practical Guide (Udemy). Languages: Arabic (native), English (professional working proficiency)."
+ },
+ {
+  "id": "contact",
+  "href": "#contact",
+  "le": "Contact",
+  "la": "تواصل",
+  "en": "Contact. Email: ayman.bery@gmail.com. LinkedIn: https://www.linkedin.com/in/aymanelbery/. GitHub: https://github.com/AymanElbery/. Phone: +966 56 427 7376 (Saudi Arabia), +20 115 042 6424 (Egypt). CV downloads: Ayman_Elbery_CV.pdf and Ayman_Elbery_CV.docx.",
+  "ar": "Contact. Email: ayman.bery@gmail.com. LinkedIn: https://www.linkedin.com/in/aymanelbery/. GitHub: https://github.com/AymanElbery/. Phone: +966 56 427 7376 (Saudi Arabia), +20 115 042 6424 (Egypt). CV downloads: Ayman_Elbery_CV.pdf and Ayman_Elbery_CV.docx."
+ },
+ {
+  "id": "cv",
+  "href": "Ayman_Elbery_CV.pdf",
+  "le": "CV (PDF)",
+  "la": "السيرة الذاتية PDF",
+  "en": "The full CV is available as PDF and Word on the site. Employment history: SAMI 05/2023-Present (Riyadh); Saudi Electronic University 11/2019-05/2023 (Riyadh); Buseet 01/2019-11/2019 (Cairo); Afaqy 12/2017-01/2019 (Cairo); Speakol 01/2016-08/2016 (Cairo).",
+  "ar": "The full CV is available as PDF and Word on the site. Employment history: SAMI 05/2023-Present (Riyadh); Saudi Electronic University 11/2019-05/2023 (Riyadh); Buseet 01/2019-11/2019 (Cairo); Afaqy 12/2017-01/2019 (Cairo); Speakol 01/2016-08/2016 (Cairo)."
+ }
+]
