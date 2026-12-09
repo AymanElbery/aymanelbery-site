@@ -22,18 +22,18 @@
 }
 #tm-panel {
   position: fixed;
-  bottom: 16px;
-  inset-inline-start: 16px;
+  bottom: 0;
+  inset-inline: 0;
   z-index: 22;
-  width: min(680px, calc(100% - 32px));
-  height: min(440px, calc(100vh - 32px));
-  height: min(440px, calc(100dvh - 32px));
+  width: 100%;
+  height: min(916px, 100vh);
+  height: min(916px, 100dvh);
   display: none;
   flex-direction: column;
   background: #000;
   color: #f2f2f2;
   border: 1px solid #3a3a3a;
-  border-radius: 10px;
+  border-radius: 10px 10px 0 0;
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
   overflow: hidden;
   font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -123,11 +123,7 @@ a.tm-l {
 }
 @media (max-width: 600px) {
   #tm-panel {
-    inset-inline-start: 8px;
-    bottom: 8px;
-    width: calc(100% - 16px);
-    height: min(70vh, 480px);
-    height: min(70dvh, 480px);
     font-size: 13px;
   }
 }
+
