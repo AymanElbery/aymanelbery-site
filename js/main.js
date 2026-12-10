@@ -73,3 +73,38 @@
     io.observe(c);
   });
 })();
+
+(function () {
+  const card = document.getElementById('docker-certificate-card');
+  const dialog = document.getElementById('docker-certificate-dialog');
+  if (!card || !dialog || typeof dialog.showModal !== 'function') return;
+
+  const image = dialog.querySelector('img');
+  const error = dialog.querySelector('.cert-image-error');
+  let backdropPress = false;
+
+  card.setAttribute('aria-haspopup', 'dialog');
+  card.setAttribute('aria-controls', dialog.id);
+  card.addEventListener('click', function (event) {
+    if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    if (dialog.open) return;
+    backdropPress = false;
+    dialog.showModal();
+    if (!image.hasAttribute('src')) image.src = card.href;
+  });
+  image.addEventListener('error', function () {
+    image.hidden = true;
+    error.hidden = false;
+  });
+  dialog.addEventListener('pointerdown', function (event) {
+    backdropPress = event.target === dialog;
+  });
+  dialog.addEventListener('click', function (event) {
+    if (backdropPress && event.target === dialog) dialog.close();
+    backdropPress = false;
+  });
+  dialog.addEventListener('close', function () {
+    card.focus({ preventScroll: true });
+  });
+})();
