@@ -29,7 +29,7 @@
 (function () {
   var rm =
     window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var cards = [].slice.call(document.querySelectorAll(".ach"));
+  var cards = [].slice.call(document.querySelectorAll(".ach[data-s]"));
   function setS(c, s) {
     c.setAttribute("data-s", s);
     c.querySelectorAll(".seg button").forEach(function (b) {

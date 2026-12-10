@@ -702,9 +702,6 @@ html[lang="ar"] h2 {
   .agrid {
     grid-template-columns: 1fr;
   }
-  .ach:last-child {
-    grid-column: auto;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .ach,

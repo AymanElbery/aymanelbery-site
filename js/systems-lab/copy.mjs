@@ -1,9 +1,5 @@
 export const copy = {
   en: {
-    title: 'Systems Lab: Fleet tracking',
-    work: 'At Buseet, I worked on real-time tracking and geofencing using Tile38, Node.js, and RabbitMQ.',
-    note: 'This browser demo uses fictional data and does not show the real system.',
-    intro: 'Move a sample vehicle into a virtual zone and watch its GPS update become a dashboard alert.',
     demo: 'SIMULATION · DEMO DATA', map: 'Route schematic', zone: 'Depot zone',
     status: 'Vehicle status', outside: 'Outside zone', inside: 'Inside zone',
     waiting: 'No events yet', waitingDetail: 'The dashboard is waiting for the vehicle to cross the boundary.',
@@ -16,10 +12,6 @@ export const copy = {
     event: 'Event payload', emptyPayload: 'Drive into the zone to see the entry event.',
   },
   ar: {
-    title: 'معمل الأنظمة: التتبّع الجغرافي',
-    work: 'في شركة بسيط (Buseet)، عملت على التتبّع اللحظي والأسوار الجغرافية باستخدام Tile38 وNode.js وRabbitMQ.',
-    note: 'التجربة التالية تعمل في المتصفح ببيانات افتراضية، ولا تعرض نظام الشركة.',
-    intro: 'حرّك مركبة تجريبية إلى منطقة افتراضية وتابع كيف تتحول إشارة الموقع إلى تنبيه في لوحة المتابعة.',
     demo: 'محاكاة · بيانات تجريبية', map: 'مخطط المسار', zone: 'منطقة المستودع',
     status: 'حالة المركبة', outside: 'خارج المنطقة', inside: 'داخل المنطقة',
     waiting: 'لا توجد أحداث بعد', waitingDetail: 'لوحة المتابعة تنتظر عبور المركبة حدود المنطقة.',

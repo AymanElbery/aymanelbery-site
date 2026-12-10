@@ -1,12 +1,11 @@
-.sl-achievement {
+/* The fleet demo is a full-width card in the achievements grid. */
+.ach-fleet {
+  grid-column: 1 / -1;
+  min-inline-size: 0;
   scroll-margin-block-start: 74px;
-  border-block-start: 1px solid var(--line);
-  margin-block-start: 32px;
-  padding-block-start: 24px;
 }
-.sl-achievement h3 { font-size: 21px; margin: 0 0 8px; }
-.sl-achievement .sl-work { margin: 0 0 8px; }
-.sl-achievement .sl-intro { color: var(--mute); margin: 0 0 18px; }
+.ach-fleet .sl-work, .ach-fleet .sl-intro, .ach-fleet noscript p { margin: 0; }
+.ach-fleet .sl-intro { color: var(--mute); }
 
 .sl-shell {
   color: var(--text);

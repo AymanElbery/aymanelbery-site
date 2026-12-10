@@ -37,6 +37,7 @@
         title: function (l) { return txt(a.querySelector("h3"), l); },
         before: function (l) { return txt(a.querySelector(".cb"), l); },
         after: function (l) { return txt(a.querySelector(".ca"), l); },
+        summary: function (l) { return txt(a.querySelector(".sl-work"), l); },
       };
     });
   }
@@ -86,7 +87,8 @@
   function filterProjects(filter) {
     var kws = keywords(filter);
     return readProjects().filter(function (p) {
-      var hay = [p.title("en"), p.before("en"), p.after("en"), p.title("ar"), p.after("ar")]
+      var hay = [p.title("en"), p.before("en"), p.after("en"), p.summary("en"),
+        p.title("ar"), p.after("ar"), p.summary("ar")]
         .join(" \n ").toLowerCase();
       return kws.some(function (k) { return has(hay, k) || hay.indexOf(k) !== -1 && k.length > 4; });
     });
@@ -165,8 +167,12 @@
       list.forEach(function (p) {
         out.push("");
         out.push({ t: p.num + "  " + p.title(), cls: "tm-h" });
-        out.push("    " + pick("قبل: ", "before: ") + p.before());
-        out.push("    " + pick("بعد: ", "after:  ") + p.after());
+        if (p.summary()) {
+          out.push("    " + p.summary());
+        } else {
+          out.push("    " + pick("قبل: ", "before: ") + p.before());
+          out.push("    " + pick("بعد: ", "after:  ") + p.after());
+        }
       });
       return out;
     },
