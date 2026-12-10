@@ -194,6 +194,66 @@ nav b {
 .hero {
   padding: 84px 0 60px;
 }
+.hero .wrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 40px;
+}
+.hero-txt {
+  min-width: 0;
+}
+.hero-photo {
+  position: relative;
+  justify-self: center;
+}
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 40%,
+    rgba(var(--acc-rgb), 0.22),
+    transparent 65%
+  );
+  z-index: 0;
+}
+.hero-photo img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border: 5px solid var(--card);
+  box-shadow:
+    0 0 0 2px var(--acc),
+    0 18px 44px -14px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 900px) {
+  .hero .wrap {
+    gap: 32px;
+  }
+  .hero-photo img {
+    width: 200px;
+    height: 200px;
+  }
+}
+@media (max-width: 700px) {
+  .hero .wrap {
+    grid-template-columns: 1fr;
+  }
+  .hero-photo {
+    order: -1;
+  }
+  .hero-photo img {
+    width: 170px;
+    height: 170px;
+  }
+}
 .sr {
   position: absolute;
   width: 1px;
@@ -864,3 +924,4 @@ html[dir="rtl"] .tl .jb::before {
   display: none !important;
   content: none !important;
 }
+
