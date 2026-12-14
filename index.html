@@ -46,6 +46,18 @@
   #contact .contact-layout { grid-template-columns: minmax(0, 1fr); }
   #contact { padding-bottom: 78px; }
 }
+/* Projects are part of, rather than separate from, the experience entry. */
+.work-project {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 14px;
+  scroll-margin-block-start: 74px;
+}
+.work-project h4 {
+  margin: 0;
+  color: var(--text);
+  font-size: 16px;
+}
 </style>
 <script>
 // Theme boot: reads the saved theme before first paint; must stay inline.
@@ -145,7 +157,16 @@ render()});
 <ul class="pts"><li><span data-ar="بناء وصيانة منصات جامعية كبيرة يستخدمها أكثر من 70,000 مستخدم بتوفر عالٍ، بـ Angular وLaravel وNode.js وTypeScript" data-en="Built and maintained large university platforms serving 70,000+ users with high availability, using Angular, Laravel, PHP, Node.js and TypeScript">بناء وصيانة منصات جامعية كبيرة يستخدمها أكثر من 70,000 مستخدم بتوفر عالٍ، بـ Angular وLaravel وNode.js وTypeScript</span></li>
 <li><span data-ar="تنفيذ الدخول الموحد مع Oracle IDM وصلاحيات الأدوار" data-en="Implemented SSO with Oracle IDM and role-based access">تنفيذ الدخول الموحد مع Oracle IDM وصلاحيات الأدوار</span></li>
 <li><span data-ar="الربط مع Oracle وSQL Server وMySQL ومع الخدمات الوطنية مثل نفاذ ويقين" data-en="Integrated Oracle, SQL Server, MySQL and national services such as Nafath and Yakeen">الربط مع Oracle وSQL Server وMySQL ومع الخدمات الوطنية مثل نفاذ ويقين</span></li>
-</ul></div>
+</ul>
+<div id="lms-platform" class="work-project" role="group" aria-labelledby="lms-platform-title">
+  <h4 id="lms-platform-title"><span data-ar="مشروع: منصة إدارة التعلّم (LMS)" data-en="Project: Learning Management System (LMS)">مشروع: منصة إدارة التعلّم (LMS)</span></h4>
+  <ul class="pts">
+          <li><span data-ar="بنيت من الصفر منصة لإدارة التعلّم باستخدام Laravel، تدعم التقييمات والاختبارات والمناهج والجلسات الحضورية وعن بُعد." data-en="Built a Laravel LMS from scratch for assessments, exams, curricula, and in-person and remote sessions.">بنيت من الصفر منصة لإدارة التعلّم باستخدام Laravel، تدعم التقييمات والاختبارات والمناهج والجلسات الحضورية وعن بُعد.</span></li>
+          <li><span data-ar="بُنيت المنصة بمعمارية متعددة العملاء (Multi-tenant)." data-en="The platform used a multi-tenant architecture.">بُنيت المنصة بمعمارية متعددة العملاء (Multi-tenant).</span></li>
+          <li><span data-ar="ربطنا المنصة مع BigBlueButton لإدارة الجلسات الافتراضية." data-en="We integrated BigBlueButton to manage virtual sessions.">ربطنا المنصة مع BigBlueButton لإدارة الجلسات الافتراضية.</span></li>
+          <li><span data-ar="استخدمت Webhooks لاستقبال بيانات الجلسات من BigBlueButton، وتخزينها في المنصة وإعداد تقارير عنها." data-en="I used webhooks to receive session data from BigBlueButton, store it in the LMS, and generate reports from it.">استخدمت Webhooks لاستقبال بيانات الجلسات من BigBlueButton، وتخزينها في المنصة وإعداد تقارير عنها.</span></li>
+        </ul>
+</div></div>
 </div>
 <div id="exp-3" class="job"><div class="rail" aria-hidden="true"><i class="node"></i></div>
 <div class="when"><b class="dt"><span data-ar="يناير 2019 - نوفمبر 2019" data-en="Jan 2019 - Nov 2019">يناير 2019 - نوفمبر 2019</span></b><span class="ct"><span data-ar="القاهرة" data-en="Cairo">القاهرة</span></span><span class="dur"><span data-ar="10 أشهر" data-en="10 mo">10 أشهر</span></span></div>
