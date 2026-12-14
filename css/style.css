@@ -1078,3 +1078,123 @@ html[lang="ar"] .cert-dialog-header h2 {
     transform: none;
   }
 }
+
+/* Standalone AI workflow panel; the muted fourth group is not a workflow step. */
+.ai-workflow {
+  padding: clamp(16px, 4vw, 42px);
+  border: 1px solid #345365;
+  border-radius: 20px;
+  background: radial-gradient(ellipse at top, #18434d 0%, transparent 65%), #101f32;
+  color: #eef8fa;
+}
+.ai-heading p {
+  margin: 0 0 8px;
+  color: #9ce2d3;
+  font-size: 13px;
+  font-weight: 650;
+}
+.ai-heading h2 {
+  margin: 0 0 28px;
+  color: #f2fafa;
+  font-size: clamp(25px, 3.7vw, 42px);
+  line-height: 1.2;
+}
+.ai-stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.ai-workflow .card {
+  border-color: #3a566b;
+  background: #182e43;
+}
+.ai-workflow .card h3 {
+  color: #eef8fa;
+}
+.ai-stage-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-block-end: 12px;
+}
+.ai-glyph {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid #417e82;
+  border-radius: 9px;
+  background: #204d56;
+  color: #a8eedc;
+}
+.ai-step {
+  color: #91aebd;
+  font: 600 12px ui-monospace, monospace;
+}
+.ai-workflow .tags {
+  direction: inherit;
+  gap: 6px;
+}
+.ai-workflow .tag {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border-color: #41677a;
+  background: #203d51;
+  color: #e2f5f5;
+  font-size: 13px;
+}
+.ai-workflow .ai-assistants {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block-start: 12px;
+  padding: 12px 16px;
+  border-style: dashed;
+  background: #142639;
+}
+.ai-workflow .ai-assistants h3 {
+  margin: 0;
+  margin-inline-end: auto;
+}
+@media (max-width: 720px) {
+  .ai-heading h2 {
+    margin-block-end: 18px;
+  }
+  .ai-stages {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .ai-workflow .ai-stage {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 10px;
+    row-gap: 3px;
+    align-items: center;
+    padding: 10px;
+  }
+  .ai-stage-meta {
+    grid-row: span 2;
+    flex-direction: column;
+    align-self: start;
+    gap: 2px;
+    margin: 0;
+  }
+  .ai-workflow .ai-stage h3 {
+    margin: 0;
+  }
+  .ai-workflow .ai-assistants {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 10px;
+    row-gap: 3px;
+    padding: 10px;
+  }
+  .ai-assistants .ai-glyph {
+    grid-row: span 2;
+  }
+}
