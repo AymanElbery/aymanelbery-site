@@ -10,7 +10,7 @@
     document.title =
       l === "ar"
         ? "أيمن البري | Ayman Elbery"
-        : "Ayman Elbery | Senior Full-Stack Engineer";
+        : "Ayman Elbery";
     try {
       localStorage.setItem("lang", l);
     } catch (e) {}
