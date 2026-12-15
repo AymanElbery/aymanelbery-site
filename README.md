@@ -21,7 +21,7 @@ One static page (Arabic/English, light/dark theme) with two extras:
 | `js/terminal.js` | Terminal logic: commands, history, completion. |
 | `assets/` | `favicon.png`, `logo.png`. |
 | `Ayman_Elbery_CV.pdf`, `Ayman_Elbery_CV.docx` | CV downloads linked from the site. |
-| `og-image-v2.jpg` | Social preview image. |
+| `og-image-v4.jpg` | Social preview image (current; v2 and v3 are kept for links already shared). A new image gets a new file name, because platforms cache previews by URL. |
 | `_worker.js` | Cloudflare Pages advanced-mode worker. Handles `POST /api/chat`; every other request goes to static assets. Generated, see "Rebuilding the chatbot files". |
 | `_routes.json` | Limits the worker to `/api/*`. Generated. |
 | `chatbot-build/` | The generator for the chatbot's derived files. Dev tooling, not deployed. |
@@ -100,7 +100,7 @@ Already configured, only needed once per project: Settings, Bindings, Add, Worke
 - <https://aymanelbery.com> loads styled, in both languages and both themes.
 - Chat works: `POST https://aymanelbery.com/api/chat` with `{"q": "What did Ayman build with Keycloak?", "lang": "en"}` returns an answer with `[n]` citations and sources.
 - The terminal opens (button or `` ` ``), runs `whoami`, closes with the red dot.
-- Static files return 200: `/css/style.css`, `/css/fonts/jfflat.woff`, `/css/terminal.css`, `/js/terminal.js`, `/assets/logo.png`, `/Ayman_Elbery_CV.pdf`, `/og-image-v2.jpg`.
+- Static files return 200: `/css/style.css`, `/css/fonts/jfflat.woff`, `/css/terminal.css`, `/js/terminal.js`, `/assets/logo.png`, `/Ayman_Elbery_CV.pdf`, `/og-image-v4.jpg`.
 - The CV download links work.
 
 ### Rollback

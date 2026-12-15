@@ -28,7 +28,7 @@ jobs:
           mkdir dist
           cp -r index.html css js assets _worker.js _routes.json \
             Ayman_Elbery_CV.pdf Ayman_Elbery_CV.docx \
-            og-image-v2.jpg og-image-v3.jpg profile_image.jpeg dist/
+            og-image-v2.jpg og-image-v3.jpg og-image-v4.jpg profile_image.jpeg dist/
 
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
