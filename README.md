@@ -1,6 +1,6 @@
 # aymanelbery-site
 
-Source code for [aymanelbery.pages.dev](https://aymanelbery.pages.dev), the personal career site of Ayman Elbery.
+Source code for [aymanelbery.com](https://aymanelbery.com), the personal career site of Ayman Elbery.
 
 One static page (Arabic/English, light/dark theme) with two extras:
 
@@ -97,8 +97,8 @@ Already configured, only needed once per project: Settings, Bindings, Add, Worke
 
 ### Verify after every deploy
 
-- <https://aymanelbery.pages.dev> loads styled, in both languages and both themes.
-- Chat works: `POST https://aymanelbery.pages.dev/api/chat` with `{"q": "What did Ayman build with Keycloak?", "lang": "en"}` returns an answer with `[n]` citations and sources.
+- <https://aymanelbery.com> loads styled, in both languages and both themes.
+- Chat works: `POST https://aymanelbery.com/api/chat` with `{"q": "What did Ayman build with Keycloak?", "lang": "en"}` returns an answer with `[n]` citations and sources.
 - The terminal opens (button or `` ` ``), runs `whoami`, closes with the red dot.
 - Static files return 200: `/css/style.css`, `/css/fonts/jfflat.woff`, `/css/terminal.css`, `/js/terminal.js`, `/assets/logo.png`, `/Ayman_Elbery_CV.pdf`, `/og-image-v2.jpg`.
 - The CV download links work.
