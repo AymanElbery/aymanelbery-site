@@ -278,7 +278,21 @@ nav b {
   max-width: none;
 }
 .loc b {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   color: var(--acc);
+  font-size: 15px;
+}
+.loc svg {
+  flex: none;
+}
+.locs:has(+ .avail) {
+  margin-bottom: 10px;
+}
+.avail {
+  margin: 0 0 24px;
+  color: var(--mute);
   font-size: 15px;
 }
 .badge {
@@ -296,6 +310,21 @@ h1 {
 }
 h1 .g {
   color: var(--text);
+}
+.hero-name {
+  margin: 0;
+  color: var(--acc);
+  font-size: 18px;
+  font-weight: 700;
+}
+.hero-name + h1 {
+  margin-top: 6px;
+}
+.hero-focus {
+  margin: 0 0 14px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 600;
 }
 .lead {
   color: var(--mute);
@@ -432,6 +461,8 @@ html[lang="ar"] h2,
 html[lang="ar"] h3,
 html[lang="ar"] b,
 html[lang="ar"] .btn,
+html[lang="ar"] .hero-name,
+html[lang="ar"] .hero-focus,
 html[lang="ar"] strong {
   font-weight: 400;
 }
@@ -1101,7 +1132,7 @@ html[lang="ar"] .cert-dialog-header h2 {
 }
 .ai-stages {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 .ai-workflow .card {
@@ -1129,10 +1160,6 @@ html[lang="ar"] .cert-dialog-header h2 {
   background: #204d56;
   color: #a8eedc;
 }
-.ai-step {
-  color: #91aebd;
-  font: 600 12px ui-monospace, monospace;
-}
 .ai-workflow .tags {
   direction: inherit;
   gap: 6px;
@@ -1147,7 +1174,7 @@ html[lang="ar"] .cert-dialog-header h2 {
   color: #e2f5f5;
   font-size: 13px;
 }
-.ai-workflow .ai-assistants {
+.ai-workflow .ai-demo {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -1157,7 +1184,7 @@ html[lang="ar"] .cert-dialog-header h2 {
   border-style: dashed;
   background: #142639;
 }
-.ai-workflow .ai-assistants h3 {
+.ai-workflow .ai-demo h3 {
   margin: 0;
   margin-inline-end: auto;
 }
@@ -1187,14 +1214,14 @@ html[lang="ar"] .cert-dialog-header h2 {
   .ai-workflow .ai-stage h3 {
     margin: 0;
   }
-  .ai-workflow .ai-assistants {
+  .ai-workflow .ai-demo {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     column-gap: 10px;
     row-gap: 3px;
     padding: 10px;
   }
-  .ai-assistants .ai-glyph {
+  .ai-demo .ai-glyph {
     grid-row: span 2;
   }
 }

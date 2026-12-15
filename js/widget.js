@@ -96,6 +96,9 @@
     btn.style.display = "flex";
   }
   btn.addEventListener("click", open);
+  document.querySelectorAll("[data-open-chat]").forEach(function (b) {
+    b.addEventListener("click", open);
+  });
   x.addEventListener("click", close);
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && panel.classList.contains("open")) close();
