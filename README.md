@@ -11,7 +11,7 @@ One static page (Arabic/English, light/dark theme) with two extras:
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | All site markup, and the source of truth for the chat knowledge base. Styles and scripts are linked, not inline. The only inline script is the small theme boot in `<head>`; it must run before first paint to avoid a theme flash. |
+| `index.html` | All site markup, and the source of truth for the chat knowledge base. Styles and scripts are linked, not inline. `js/theme.js` is loaded in `<head>` without `defer`/`async`: it must run before first paint to avoid a theme flash. |
 | `css/style.css` | Site styles. |
 | `css/widget.css` | Chat widget styles. |
 | `css/terminal.css` | Terminal styles. Fixed colors only, no theme variables, so the terminal stays black in both page themes. |
@@ -70,7 +70,7 @@ With no source changes the output is byte-identical to the committed files. Afte
 
 ## Deploy to Cloudflare Pages
 
-Deployment is a manual upload in the Cloudflare dashboard. There is no Git integration connected, so pushing to this repo does not deploy anything by itself.
+Every push to `main` deploys automatically: [.github/workflows/deploy.yml](.github/workflows/deploy.yml) runs the tests, copies the site files into `dist/` and runs `wrangler pages deploy` to the `aymanelbery` project. It needs the repo secrets `CLOUDFLARE_API_TOKEN` (permission: Account, Cloudflare Pages, Edit) and `CLOUDFLARE_ACCOUNT_ID`. To deploy without a push: GitHub, Actions, Deploy to Cloudflare Pages, Run workflow. The manual upload below still works as a fallback. When adding a new root-level file the site serves, add it to the copy step in the workflow.
 
 ### What to upload
 
@@ -113,7 +113,7 @@ Dashboard, Workers & Pages, `aymanelbery`, Deployments: open the three-dot menu 
 - **Chat answers "unavailable" or `/api/chat` errors.** The Workers AI binding is missing or not named exactly `AI`. Check Settings, Bindings.
 - **The worker is ignored (all requests static).** `_worker.js` and `_routes.json` were not at the root of the upload.
 - **Uploaded file names have a numeric prefix like `3-Ayman_Elbery_CV.pdf`.** This happens when files are staged through an automated browser. Strip the prefix with the regex `^\d+-` (not `^\d-`, which breaks at 10 or more files) before deploying. Manual uploads do not need this.
-- **Theme flash on load.** The inline theme boot script in `<head>` must stay the first script on the page.
+- **Theme flash on load.** `js/theme.js` must stay the first script in `<head>`, without `defer` or `async`.
 - **`build.py` output changed unexpectedly.** The extraction is whitespace-sensitive. Review the `kb.json` diff; either keep the markup change and commit the new passages, or restore the markup.
 
 ## Note: `_worker.js` is reconstructed

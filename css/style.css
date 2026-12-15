@@ -1198,3 +1198,33 @@ html[lang="ar"] .cert-dialog-header h2 {
     grid-row: span 2;
   }
 }
+
+/* Contact section and work projects (moved from index.html). */
+#contact .contact-layout { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 16px 24px; align-items: start; }
+#contact .contact-phone-box { padding: 16px; }
+#contact .contact-phones { display: grid; gap: 8px; }
+#contact .contact-phone { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; padding: 7px 12px; }
+#contact .contact-phone bdi { white-space: nowrap; }
+#contact .contact-phone span { color: var(--mute); font-size: 14px; }
+#contact .contact-methods { display: grid; justify-items: start; gap: 12px; }
+#contact .contact-socials { display: flex; flex-wrap: wrap; gap: 8px; }
+#contact .contact-social { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 13px; }
+#contact .contact-social svg { flex: none; color: var(--acc); }
+#contact .contact-phone:hover, #contact .contact-social:hover { border-color: var(--acc); }
+#contact a:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+@media (max-width: 720px) {
+  #contact .contact-layout { grid-template-columns: minmax(0, 1fr); }
+  #contact { padding-bottom: 78px; }
+}
+/* Projects are part of, rather than separate from, the experience entry. */
+.work-project {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 14px;
+  scroll-margin-block-start: 74px;
+}
+.work-project h4 {
+  margin: 0;
+  color: var(--text);
+  font-size: 16px;
+}

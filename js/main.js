@@ -23,7 +23,7 @@
   try {
     s = localStorage.getItem("lang");
   } catch (e) {}
-  set(q || s || "ar");
+  set(q || s || "en");
 })();
 
 (function () {
