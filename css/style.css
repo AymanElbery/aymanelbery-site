@@ -1262,28 +1262,59 @@ html[lang="ar"] .cert-dialog-header h2 {
   color: var(--mute);
   font-size: 14px;
 }
-#recommendations .recs-note a {
-  white-space: nowrap;
-}
-.recs {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+.recs-track {
+  display: flex;
   gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.recs-track::-webkit-scrollbar {
+  display: none;
+}
+.recs-track:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 4px;
+}
+.recs-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
 }
 .rec {
+  width: 100%;
+  max-width: 760px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 18px;
 }
-.rec-lead {
-  grid-column: 1 / -1;
+.rec-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: auto 0 0;
+}
+.rec-mark {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 44px;
+  line-height: 0.6;
+  height: 26px;
+  color: var(--acc);
+  opacity: 0.65;
 }
 .rec blockquote {
   margin: 0;
-  max-width: 72ch;
   color: var(--soft);
-  font-size: 15px;
-  line-height: 1.7;
+  font-size: 15.5px;
+  line-height: 1.68;
   text-align: start;
 }
 .rec blockquote p {
@@ -1292,30 +1323,29 @@ html[lang="ar"] .cert-dialog-header h2 {
 .rec blockquote p:last-child {
   margin-bottom: 0;
 }
-.rec-lead blockquote {
-  font-size: 16px;
-}
 .rec-meta {
   display: flex;
   direction: ltr;
-  gap: 12px;
-  align-items: flex-start;
+  gap: 14px;
+  align-items: center;
   margin-top: auto;
-  padding-top: 14px;
+  padding-top: 16px;
   border-top: 1px solid var(--line);
 }
 .rec-avatar {
   flex: none;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
+  overflow: hidden;
   border: 1px solid var(--line);
   background: var(--surf2);
-  color: var(--acc);
-  font-size: 13px;
-  letter-spacing: 0.5px;
+}
+.rec-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .rec-who {
   display: flex;
@@ -1348,4 +1378,95 @@ html[lang="ar"] .cert-dialog-header h2 {
 }
 html[lang="ar"] .rec-name {
   font-weight: 400;
+}
+.recs-controls {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+.recs-slider.is-ready .recs-controls {
+  display: flex;
+}
+.recs-arrow {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+}
+.recs-arrow svg {
+  width: 18px;
+  height: 18px;
+}
+.recs-arrow[data-recs-next] svg {
+  transform: rotate(180deg);
+}
+html[lang="ar"] .recs-arrow[data-recs-prev] svg {
+  transform: scaleX(-1);
+}
+html[lang="ar"] .recs-arrow[data-recs-next] svg {
+  transform: rotate(180deg) scaleX(-1);
+}
+.recs-arrow:hover:not(:disabled) {
+  border-color: var(--acc);
+  color: var(--acc);
+}
+.recs-arrow:focus-visible,
+.recs-dot:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 2px;
+}
+.recs-arrow:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.recs-dots {
+  display: flex;
+  gap: 2px;
+}
+.recs-dot {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.recs-dot::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 4px;
+  background: var(--line);
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+.recs-dot[aria-current="true"]::after {
+  width: 20px;
+  margin-left: -10px;
+  background: var(--acc);
+}
+.recs-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .recs-dot::after {
+    transition: none;
+  }
 }

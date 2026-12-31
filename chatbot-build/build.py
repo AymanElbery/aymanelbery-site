@@ -28,7 +28,7 @@ def text(frag, lang):
     """Strip markup from an HTML fragment, keeping the text for one language."""
     frag = re.sub(r"<svg.*?</svg>", "", frag, flags=re.S)
     frag = re.sub(r"<button.*?</button>", "", frag, flags=re.S)
-    frag = re.sub(r'<span class="rec-avatar".*?</span>', "", frag, flags=re.S)
+    frag = re.sub(r'<span class="(?:rec-avatar|rec-mark)".*?</span>', "", frag, flags=re.S)
     frag = re.sub(
         r'<span[^>]*data-ar="([^"]*)"[^>]*data-en="([^"]*)"[^>]*>.*?</span>',
         lambda m: H.unescape(m.group(1 if lang == "ar" else 2)),
